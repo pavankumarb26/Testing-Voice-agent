@@ -1,0 +1,39 @@
+{
+  "name": "omnidimension-dispatch-app",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "server": "node server/index.mjs",
+    "dev": "concurrently -n proxy,expo -c cyan,magenta \"node server/index.mjs\" \"expo start\"",
+    "dev:web": "concurrently -n proxy,web -c cyan,green \"node server/index.mjs\" \"expo start --web\"",
+    "build:web": "expo export --platform web",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~4.0.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "expo": "~52.0.37",
+    "expo-asset": "^58.0.21",
+    "expo-clipboard": "~7.0.1",
+    "expo-status-bar": "~2.0.1",
+    "express": "^4.21.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-native": "0.76.7",
+    "react-native-safe-area-context": "4.12.0",
+    "react-native-web": "~0.19.13"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@types/react": "~18.3.12",
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.3"
+  }
+}

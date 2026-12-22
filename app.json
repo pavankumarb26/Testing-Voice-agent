@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "OmniDimension Dispatch",
+    "slug": "omnidimension-dispatch",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.omnidimension.dispatch"
+    },
+    "android": {
+      "package": "com.omnidimension.dispatch"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    }
+  }
+}
